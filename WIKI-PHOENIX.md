@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="460" height="300" src="https://github.com/CodeSystem2022/Phoenix_DevLab_4Semestre/assets/80373813/970dcc76-f4c9-4ee8-8444-39d6cfd46c1f)">
+  <img width="460"  src="https://github.com/CodeSystem2022/Phoenix_DevLab_4Semestre/assets/80373813/970dcc76-f4c9-4ee8-8444-39d6cfd46c1f)">
 </p>
 
 
@@ -17,4 +17,4 @@ Desarrollo de APIs: Node.js es una elección común para construir APIs RESTful 
 
 IoT (Internet de las cosas): Node.js es utilizado en proyectos de IoT para controlar dispositivos y recopilar datos de sensores debido a su bajo consumo de recursos y su capacidad para trabajar con hardware.
 
-documentacion oficial: https://nodejs.org/es
+documentación oficial: https://nodejs.org/es
