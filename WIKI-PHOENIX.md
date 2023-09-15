@@ -1,7 +1,8 @@
 <p align="center">
   <img width="460" height="300" src="https://github.com/CodeSystem2022/Phoenix_DevLab_4Semestre/assets/80373813/970dcc76-f4c9-4ee8-8444-39d6cfd46c1f)">
 </p>
-#h1Node.js
+
+
 Node.js es un entorno de tiempo de ejecución de JavaScript de código abierto que permite ejecutar JavaScript en el servidor. Es conocido por su eficiencia y velocidad, lo que lo hace ideal para aplicaciones web en tiempo real y servicios de red.
 
 Categorías principales de Node.js:
@@ -15,3 +16,5 @@ Automatización y scripts: Node.js se utiliza en scripts y herramientas de autom
 Desarrollo de APIs: Node.js es una elección común para construir APIs RESTful y GraphQL debido a su capacidad para manejar solicitudes y respuestas de manera eficaz.
 
 IoT (Internet de las cosas): Node.js es utilizado en proyectos de IoT para controlar dispositivos y recopilar datos de sensores debido a su bajo consumo de recursos y su capacidad para trabajar con hardware.
+
+documentacion oficial: https://nodejs.org/es
